@@ -1,0 +1,1357 @@
+/* RESPONSIVENESS - DEVICE SCREEN */
+/* 1. 1024 width - CHARLES ALEJAGA */ 
+@media screen and (max-width: 1024px) {
+    /* header */
+    .header-container {
+        padding: 1.5rem 1.5rem;
+    }
+    .header-btn {
+        width: 100px;
+    }
+    .rent-btn {
+        width: 100px;
+    }
+        /* Home */
+    .home-first-panel img {
+        width: 50%;
+    }
+    .home-first-panel h2 {
+        font-size: 4rem;
+        margin-top: 2rem;
+    }
+    .home-first-panel p {
+        font-size: 0.9rem;
+        width: 80%;
+    }
+    .fp-buttons a {
+        font-size: 0.9rem;
+        height: 35px;
+        width: 100px;
+        line-height: 35px;
+    }
+    .rent-btn {
+        margin-right: 2rem;
+    }
+    /* 2. How It Works */
+    .hiw-section {
+        margin-top: 3rem;
+    }
+    .hiw_text {
+        padding: 3rem;
+    }
+    .hiw_text h1 {
+        font-size: 2.5rem;
+    }
+    .hiw_slider {
+        padding: 0 1.5rem;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+    }
+    .hiw_slider-card {
+        width: 100%;
+    }
+    .hiw_slider-card h3 {
+        font-size: 0.9rem;
+    }
+    .hiw_slider-card p {
+        font-size: 0.8rem;
+    }
+    .hiw_slider-card img {
+        width: 90%;
+    }
+    .hiw_paragraph {
+        margin: 2rem;
+    }
+    .hiw_paragraph h1 {
+        font-size: 1.5rem;
+    }
+    .hiw_paragraph p {
+        font-size: 0.9rem;
+        width: 90%;
+    }
+    .hiw_paragraph video {
+        width: 90%;
+        height: auto;
+    }
+
+    /* 3. - Offers */
+    .offers_text h4 {
+        font-size: 0.9rem;
+    }
+    .offers_text h1 {
+        font-size: 2.5rem;
+    }
+    .offers_text p {
+        font-size: 0.9rem;
+        width: 90%;
+    }
+    .offers_container {
+        flex-direction: row;
+        gap: 1.5rem; /* Adjust space between the cards */
+        padding: 0 1rem;
+    }
+    .offers_card {
+        width: 40%; /* Adjust width for each card */
+        padding: 1.5rem;
+    }
+    .offers_card h2 {
+        font-size: 1.3rem;
+    }
+    .offers_card p {
+        font-size: 0.9rem;
+    }
+
+    /* 4 - Vehicles */
+    .descriptor_slider-container {
+        padding: 0 1.5rem;
+    }
+    .descriptor_slider-card {
+        width: 70%;
+        padding: 10px;
+    }
+    .descriptor_slider-card h1 {
+        font-size: 0.9rem;
+    }
+    .descriptor_slider-card p {
+        font-size: 0.7rem;
+    }
+
+    /* 6. About */
+    .team-container {
+        display: grid;
+        grid-template-columns: 250px 250px;
+        gap: 1rem; /* Space between the cards */
+        justify-content: center;
+    }
+    .team-card {
+        width: 250px; /* Fixed width for each card */
+    }
+
+    /*Form CSS*/
+    .form-container {
+        padding: 1.5rem 0;
+    }
+    .rent-form {
+        max-width: 80%;
+        overflow: hidden;
+    }
+    /* ty -pop up */
+    .contact-ty-popup {
+        width: 60%;
+    }
+}
+
+/* 2. 768 width - ABIGAIL ALLADO */
+@media screen and (max-width: 768px) {
+    /* Header */
+    .header-container {
+        padding: 1rem 1.5rem;
+    }
+    .header-logo img {
+        display: none;
+    }
+    .header-links {
+        display: none;
+    }
+    .header-btn {
+        margin-right: 40px;
+        width: 40px;
+    }
+    .header-btn .menu-btn {
+        display: block;
+    }
+    .menu-btn img {
+        width: 40px;
+    }
+    .header-logo .logo-text {
+        display: block;
+        font-size: 2.5rem;
+    }
+    /* header scrolled */
+    header.scrolled .logo img {
+        display: none; /* Hide logo when scrolled */
+    }
+    header.scrolled .rent-btn {
+        display: none;
+    }
+    /* Home Section */
+    .home-first-panel h2 {
+        margin-top: 2.5rem;
+        font-size: 4rem;
+    }
+    .home-first-panel h3 {
+        font-size: .8rem;
+    }
+    .home-first-panel p {
+        font-size: 0.8rem;
+    }
+    .fp-buttons a {
+        font-size: .8rem;
+        height: 30px;
+        width: 100px;
+        line-height: 30px;
+    }
+    /* hiw */
+    .hiw_slider {
+        padding: 0 1.5rem;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+    }
+    .hiw_slider-card {
+        width: 100%;
+    }
+    .hiw_paragraph video {
+        width: 90%;
+    }
+    /* vehicles */
+    .vehicle-slider-container {
+        display: grid;
+    }    
+    /* offers */
+    .offers_container {
+        display: grid;
+    }
+    .offers_card {
+        width: 60%;
+        margin: 0 auto;
+    }
+    /* pricing */
+
+    /* founder */
+    .founder-card {
+        display: flex;
+        flex-direction: column;
+    }
+    .founder-card {
+        padding: 1rem;
+    }
+    .founder-img {
+        margin: 0 auto;
+    }
+    .founder-card img{
+        margin-right: 0; /* Add some space between image and text */
+    }
+    .founder-info {
+        display: flex;
+        flex-direction: column; /* Arrange text vertically */
+        align-items: center;
+    }
+    /* team */
+    .team-container {
+        grid-template-columns: 250px 250px;
+        gap: 1rem; /* Space between the cards */
+    }
+    /* contact */
+    .contact-content {
+        display: grid;
+        gap: 1rem;
+        margin: 0 auto;
+    }
+    .contact-details {
+        padding: 0 2rem;
+        width: 95%;
+    }
+    .contact-form {
+        width: 95%;
+        padding: 2.5rem;
+        margin: 0 auto;
+        margin-top: 2.5rem;
+    }
+    .contact-details {
+        order: 1;
+    }
+    .contact-form {
+        order: 2;
+    }
+    /* location */
+    .location-details {
+        margin-left: 2.5rem;
+    }
+    /* footer */
+    footer {
+        display: none;
+    }
+    .footer-mini {
+        display: block;
+        font-size: 1rem;
+        padding: 1rem;
+    }
+    /* rent form */
+    .form-container {
+        padding: 1.5rem 0;
+    }
+    .rent-form {
+        background-color: white;
+        border-radius: 25px;
+        font-size: 1rem;
+        padding: 2.5rem;
+        margin: 0 auto;
+        max-width: 90%;
+    }
+    /* ty -pop up */
+    .contact-ty-popup {
+        width: 80%;
+    }
+}
+
+/* 3. 414 width - CHARLES ALEJAGA */
+@media screen and (max-width: 414px) {
+    .header-container {
+        padding: 1rem 1rem;
+    }
+    .header-logo img {
+        display: none;
+    }
+    .header-links {
+        display: none;
+    }
+    .header-btn {
+        margin-right: 30px;
+        width: 30px;
+    }
+    .header-btn .menu-btn {
+        display: block;
+    }
+    .menu-btn img {
+        width: 30px;
+    }
+    .header-logo .logo-text {
+        display: block;
+        font-size: 2rem;
+    }
+    /* menu content */
+    .menu-content li a {
+        font-size: 0.7rem;
+        padding: 10px;
+    }
+    /* header scrolled */
+    header.scrolled .logo img {
+        display: none; /* Hide logo when scrolled */
+    }
+    header.scrolled .rent-btn {
+        display: none;
+    }
+    /* Home Section */
+    /* Welcome Panel */
+    .home-first-panel h2 {
+        margin-top: 1.5rem;
+        font-size: 2.5rem;
+    }
+    .home-first-panel h3 {
+        font-size: .7rem;
+        margin-bottom: 0.15rem;
+    }
+    .home-first-panel p {
+        margin-top: 0.4rem;
+        font-size: .45rem;
+    }
+    .home-first-panel img {
+        width: 80%;
+    }
+    .fp-buttons {
+        margin-top: 0.5rem;
+    }
+    .fp-buttons button {
+        font-size: .4rem;
+        height: 15px;
+        width: 60px;
+        line-height: 15px;
+    }
+    .fp-buttons a {
+        font-size: .4rem;
+        height: 15px;
+        width: 60px;
+        line-height: 15px;
+    }
+
+    /* hiw */
+    .hiw_text {
+        padding: 2.5rem;
+    }
+    .hiw_text h1 {
+        font-size: 1.5rem;
+    }
+    .hiw_text p {
+        font-size: 0.6rem;
+    }
+    .hiw_slider {
+        margin: 1.5rem auto;
+        display: grid;
+        grid-template-columns: 270px;
+        gap: 1rem;
+        justify-content: space-evenly;
+    }
+    .hiw_slider-card {
+        width: 270px;
+        padding: 0.5rem;
+    }
+    .hiw_slider-card h3 {
+        font-size: 0.8rem;
+        color: #004AAD;
+    }
+    .hiw_slider-card img {
+        width: 150px;
+    }
+    .hiw_slider-card p {
+        font-size: 0.6rem;
+    }
+    .hiw_paragraph {
+        margin: 2.5rem;
+    }
+    .hiw_paragraph h1 {
+        margin-top: .5rem;
+        font-size: 1rem;
+        color: #004AAD;
+    }
+    .hiw_paragraph p {
+        font-size: .6rem;
+        width: 95%;
+        margin: 0 auto;
+    }
+    .hiw_paragraph video {
+        margin-top: 1.5rem;
+        width: 95%;
+    }
+    /* offers */
+    .offers-section {
+        scroll-margin-top: 3rem;
+        margin-top: 3rem;
+    }
+    .offers_text h4 {
+        font-size: .6rem;
+    }
+    .offers_text h1 {
+        font-size: 1.5rem;
+    }
+    .offers_text p {
+        font-size: 0.6rem;
+        width: 80%;
+        margin: 0 auto;
+    }
+    .offers_container {
+        display: flex;
+        flex-direction: column;
+        padding: 0 2rem;
+    }
+    .offers_card {
+        width: 270px; /* Fixed width for each card */
+        padding: 1rem;
+    }
+    .offers_card img {
+        width: 70px;
+    }
+    .offers_card h2 {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+    .offers_card p {
+        font-size: 0.6rem;
+    }
+    .offers_button_container {
+        gap: 0.5rem; /* Space between the buttons */
+        margin-top: 0.5rem;
+    }
+    .offers_vehicles-btn, .offers_price-btn {
+        padding: 0.3rem 0;
+        font-size: 0.6rem;
+    }
+    /* vehicle */
+    .vehicle-section {
+        scroll-margin-top: 3rem;
+        margin-top: 3rem;
+    }
+    .vehicle-text h1 {
+        font-size: 1.5rem;
+    }
+    .vehicle-text p {
+        font-size: 0.6rem;
+    }
+    .vehicle-slider-container {
+        flex-direction: column;
+        margin: 1.5rem 2rem;
+        gap: 1.5rem;
+    }
+    .vehicle-slider {
+        border-radius: 10px;
+        padding: 0.5rem;
+    }
+    .vehicle-desc {
+        margin: 0.5rem;
+        padding: 0.5rem;
+    }
+    .vehicle-desc img {
+        width: 170px;
+    }
+    .vehicle-desc h3, p {
+        font-size: 0.7rem;    
+    }
+    .vehicle-desc p {
+        font-size: 0.6rem;    
+    }
+    .vehicle-rent {
+        color: white;
+        border-radius: 5px;
+        height: 20px;
+        width: 80px;
+        line-height: 20px;
+        font-size: 0.6rem;
+    }
+    .descriptor_slider {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        margin: 0 0.8rem;
+    }
+    .descriptor_slider-card {
+        width: 100%;
+        padding: 10px;
+    }
+    .descriptor_slider-card h1 {
+        font-size: 0.8rem;
+        padding-bottom: 3px;
+    }
+    .descriptor_slider-card p {
+        font-size: 0.6rem;
+    }
+    /* pricing */
+    .pricing-section {
+        scroll-margin-top: 3rem;
+        margin-top: 3rem;
+    }
+    .pricing-title h1{
+        font-size: 1.5rem;
+    }
+    .pricing-title p {
+        font-size: 0.6rem;
+        width: 80%;
+    }
+    .pricing-container {
+        margin-top: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .self-drive-container, .with-driver-container {
+        flex: 1; /* Each container takes up equal space */
+        padding: 1rem;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .main-card {
+        color: white;
+        max-width: 200px;
+        margin: 0.5rem auto;
+    }
+    .main-card {
+        color: white;
+        max-width: 200px;
+        margin: 0.5rem auto;
+    }
+    .main-card img {
+        width: 80px;
+    }
+    .main-card h2 {
+        font-size: 1rem;
+    }
+    .sub-card h3{
+        font-size: 0.8rem;
+        color: black;
+        margin-bottom: 3px;
+    }
+    .sub-card p {
+        font-size: 0.6rem;
+    }
+    /* tac */
+    .tac_text h4 {
+        font-size: 1rem;
+        color: black;
+        margin-top: 70px;
+    }
+    .tac_text p {
+        font-size: .6rem;
+    }
+    .tac_slider-container {
+        margin-top: 1.5rem;
+        padding: 0 2rem;
+    }
+    .tac_slider {
+        display: flex;
+        flex-direction: column;
+    }
+    .tac_slider-card {
+        padding: 0.8rem;
+    }
+    .tac_slider-card h1 {
+        font-size: .8rem;
+        margin-bottom: 3px;
+    }
+    .tac_slider-card p {
+        font-size: 0.6rem;
+    }
+    /* about */
+    .about-section {
+        scroll-margin-top: 3rem;
+        margin-top: 3rem;
+    }
+    .aboutus_text {
+        width: 90%;
+        padding: 1.5rem;
+        border-radius: 25px;
+    }
+    .aboutus_text h1 {
+        font-size: 1.5rem;
+    }
+    .aboutus_text p {
+        font-size: 0.6rem;
+        width: 90%;
+    }
+    .aboutus_container {
+        margin-top: 1.5rem;
+        flex-direction: column;
+        padding: 0 2rem;
+    }
+    .aboutus_card {
+        width: 100%;
+    }
+    .aboutus_card img {
+        width: 80px;
+    }
+    .aboutus_card h2 {
+        font-size: 0.8rem;
+        margin-bottom: 3px;
+    }
+    .aboutus_card p {
+        font-size: 0.6rem;
+    }
+    /* founder */
+    .ourteam_text {
+        margin-top: 3rem;
+    }
+    .ourteam_text h1 {
+        font-size: 1.5rem;
+    }
+    .ourteam_text p {
+        font-size: .6rem;
+        width: 80%;
+    }
+
+    .founder-container {
+        width: 80%; /* Adjust the width */
+        padding: 8px; /* Adjust padding */
+        text-align: center;
+        justify-content: center;
+    }
+    .founder-card {
+        display: grid;
+        padding: 0.5rem; /* Adjust padding */
+    }
+    .founder-card img {
+        max-width: 200px; /* Adjust the width of the image */
+        height: auto; /* Maintain aspect ratio */
+        margin: 0 auto; /* Center image and add space below */
+    }
+    .founder-info h1 {
+        font-size: 1.2rem; /* Adjust font size */
+        text-align: center;
+    }
+    .founder-info h3 {
+        font-size: 1.2rem; /* Adjust font size */
+        text-align: center;
+    }
+    .founder-info p {
+        font-size: 0.9rem; /* Adjust font size */
+        text-align: center;
+    }
+
+    .team-container {
+        display: grid;
+        grid-template-columns: 150px 150px;
+        gap: 1rem; /* Space between the cards */
+    }
+    .team-card {
+        width: 150px; /* Fixed width for each card */
+        padding: 0.5rem;
+    }
+    .team-card img {
+        width: 100px; /* Adjust the width of the image */
+        height: 100px;
+    }
+    .team-card h4 {
+        margin-top: 3px;
+        font-size: 0.8rem;
+        color: #004AAD;
+    }
+    .team-card h5 {
+        margin-top: 3px;
+        font-size: 0.6rem;
+        color: black;
+    }
+    /* contact */
+    .contact-section {
+        scroll-margin-top: 3rem;
+        margin-top: 3rem;
+    }
+    .contact-content {
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    .contact-details {
+        padding: 0 2rem;
+        width: 100%;
+    }
+    .contact-details h4 {
+        font-size: 1rem;
+    }
+    .contact-details p {
+        font-size: 0.6rem;
+        margin-bottom: 15px;
+    }
+    .contact-details h1 {
+        font-weight: 800;
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+    .contact-details-group {
+        margin-top: 7px;
+    }
+    .contact-details-group img {
+        width: 30px;
+        height: 30px;
+    }
+    .contact-form {
+        width: 95%;
+        padding: 1.5rem;
+        margin: 1rem auto;
+    }
+    .contact-form-group label { 
+        font-size: .8rem;
+    }
+    .contact-form-group input, textarea {
+        font-size: .8rem;
+    }
+    .contact-form button {
+        font-size: .6rem;
+    }
+    /* location */
+    .location-section {
+        margin-top: 3rem;
+    }
+    .location-details {
+        margin-left: 1rem;
+        gap: 0rem;
+    }
+    .location-details img {
+        width: 40px;
+        height: 40px;
+    }
+    .location-details .desc {
+        h1 {
+            font-size: 1.5rem;
+            margin-top: 0;
+            line-height: 30px;
+        }
+        span {
+            color: #004AAD;
+        }
+        p {
+            font: 0.5rem;
+        }
+    }
+    /* faqs */
+    .faqs_title {
+        font-size: 1.5rem;
+    }
+    .faqs_text {
+        font-size: 1rem;
+    }
+    .faqs_description {
+        font-size: 0.6rem;
+    }    
+    .question h3
+    {
+        font-size: 0.8rem;
+    }
+    .answer p
+    {
+        font-size: 0.6rem;
+        text-align: justify;
+    }
+    /* footer */
+    footer {
+        display: none;
+    }
+    .footer-mini {
+        display: block;
+        padding: 0.8rem;
+    }
+    .footer-mini p {
+        font-size: 0.6rem;
+    }
+    /* rent form */
+    .rent-form {
+        max-width: 95%;
+        overflow: auto;
+        padding: 1.5rem;
+    }
+    form {
+        gap: 0.8rem;
+    }
+    .modal-title {
+        text-align: center;
+        font-size: 1.25rem; /* Adjust the font size as needed */
+    }
+    select, input {
+        width: 100%;
+        border-radius: 10px; /* Adjust the border radius as needed */
+        padding: 0.5rem 10px; /* Increase padding for larger input boxes */
+        margin-bottom: 0.5rem;
+        border: 1px solid #c3c3c3; /* Optional: add a default border */
+        font-size: 0.8rem; /* Increase font size if desired */
+    }   
+    .form-button {
+        padding: 10px 20px;
+        font-size: .6rem;
+    }
+    /* ty -pop up */
+    .contact-ty-popup {
+        width: 80%;
+    }
+    .contact-ty-popup img {
+        width: 100px;
+    }
+    .contact-ty-popup h1 {
+        font-size: 1.5em;
+    }
+    .contact-ty-popup p {
+        font-weight: 400;
+        font-size: 0.8em;
+        padding: 0 0 .8rem;
+    }
+    .contact-ty-popup button {
+        font-size: .8em;
+        padding: 10px 15px;
+    }
+}
+
+/* 4. 360 width - ABIGAIL ALLADO */
+@media screen and (max-width: 360px) {
+    .header-container {
+        padding: 0.8rem 0.8rem;
+    }
+    .header-logo img {
+        display: none;
+    }
+    .header-links {
+        display: none;
+    }
+    .header-btn {
+        margin-right: 40px;
+        width: 25px;
+    }
+    .header-btn .menu-btn {
+        display: block;
+    }
+    .menu-btn img {
+        width: 25px;
+    }
+    .header-logo .logo-text {
+        display: block;
+        font-size: 1.5rem;
+    }
+    /* menu contnet */
+    .menu-content li a {
+        font-size: 0.7rem;
+        padding: 10px;
+    }
+    /* header scrolled */
+    header.scrolled .logo img {
+        display: none; /* Hide logo when scrolled */
+    }
+    header.scrolled .rent-btn {
+        display: none;
+    }
+    /* Home Section */
+    /* Welcome Panel */
+    .home-first-panel h2 {
+        margin-top: 2.5rem;
+        font-size: 2rem;
+    }
+    .home-first-panel h3 {
+        font-size: .4rem;
+        margin-bottom: 0.3rem;
+    }
+    .home-first-panel p {
+        margin-top: 0.3rem;
+        font-size: .5rem;
+    }
+    .home-first-panel img {
+        width: 50%;
+    }
+    .fp-buttons {
+        margin-top: 0.5rem;
+    }
+    .fp-buttons button {
+        font-size: .4rem;
+        height: 15px;
+        width: 60px;
+        line-height: 15px;
+    }
+    .fp-buttons a {
+        font-size: .4rem;
+        height: 15px;
+        width: 60px;
+        line-height: 15px;
+    }
+    /* hiw */
+    .hiw_text {
+        padding: 2.5rem;
+    }
+    .hiw_text h1 {
+        font-size: 1.5rem;
+    }
+    .hiw_text p {
+        font-size: 0.6rem;
+    }
+    .hiw_slider {
+        margin: 1.5rem auto;
+        display: grid;
+        grid-template-columns: 270px;
+        gap: 1rem;
+        justify-content: space-evenly;
+    }
+    .hiw_slider-card {
+        width: 270px;
+        padding: 0.5rem;
+    }
+    .hiw_slider-card h3 {
+        font-size: 0.8rem;
+        color: #004AAD;
+    }
+    .hiw_slider-card img {
+        width: 150px;
+    }
+    .hiw_slider-card p {
+        font-size: 0.6rem;
+    }
+    .hiw_paragraph {
+        margin: 2.5rem;
+    }
+    .hiw_paragraph h1 {
+        margin-top: .5rem;
+        font-size: 1rem;
+        color: #004AAD;
+    }
+    .hiw_paragraph p {
+        font-size: .6rem;
+        width: 95%;
+        margin: 0 auto;
+    }
+    .hiw_paragraph video {
+        margin-top: 1.5rem;
+        width: 95%;
+    }
+    /* offers */
+    .offers-section {
+        scroll-margin-top: 3rem;
+        margin-top: 3rem;
+    }
+    .offers_text h4 {
+        font-size: .6rem;
+    }
+    .offers_text h1 {
+        font-size: 1.5rem;
+    }
+    .offers_text p {
+        font-size: 0.6rem;
+        width: 80%;
+        margin: 0 auto;
+    }
+    .offers_container {
+        display: flex;
+        flex-direction: column;
+        padding: 0 2rem;
+    }
+    .offers_card {
+        width: 270px; /* Fixed width for each card */
+        padding: 1rem;
+    }
+    .offers_card img {
+        width: 70px;
+    }
+    .offers_card h2 {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+    .offers_card p {
+        font-size: 0.6rem;
+    }
+    .offers_button_container {
+        gap: 0.5rem; /* Space between the buttons */
+        margin-top: 0.5rem;
+    }
+    .offers_vehicles-btn, .offers_price-btn {
+        padding: 0.3rem 0;
+        font-size: 0.6rem;
+    }
+    /* vehicle */
+    .vehicle-section {
+        scroll-margin-top: 3rem;
+        margin-top: 3rem;
+    }
+    .vehicle-text h1 {
+        font-size: 1.5rem;
+    }
+    .vehicle-text p {
+        font-size: 0.6rem;
+    }
+    .vehicle-slider-container {
+        flex-direction: column;
+        margin: 1.5rem 2rem;
+        gap: 1.5rem;
+    }
+    .vehicle-slider {
+        border-radius: 10px;
+        padding: 0.5rem;
+    }
+    .vehicle-desc {
+        margin: 0.5rem;
+        padding: 0.5rem;
+    }
+    .vehicle-desc img {
+        width: 170px;
+    }
+    .vehicle-desc h3, p {
+        font-size: 0.7rem;    
+    }
+    .vehicle-desc p {
+        font-size: 0.6rem;    
+    }
+    .vehicle-rent {
+        color: white;
+        border-radius: 5px;
+        height: 20px;
+        width: 80px;
+        line-height: 20px;
+        font-size: 0.6rem;
+    }
+    .descriptor_slider {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        margin: 0 0.8rem;
+    }
+    .descriptor_slider-card {
+        width: 100%;
+        padding: 10px;
+    }
+    .descriptor_slider-card h1 {
+        font-size: 0.8rem;
+        padding-bottom: 3px;
+    }
+    .descriptor_slider-card p {
+        font-size: 0.6rem;
+    }
+    /* pricing */
+    .pricing-section {
+        scroll-margin-top: 3rem;
+        margin-top: 3rem;
+    }
+    .pricing-title h1{
+        font-size: 1.5rem;
+    }
+    .pricing-title p {
+        font-size: 0.6rem;
+        width: 80%;
+    }
+    .pricing-container {
+        margin-top: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .self-drive-container, .with-driver-container {
+        flex: 1; /* Each container takes up equal space */
+        padding: 1rem;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .main-card {
+        color: white;
+        max-width: 200px;
+        margin: 0.5rem auto;
+    }
+    .main-card {
+        color: white;
+        max-width: 200px;
+        margin: 0.5rem auto;
+    }
+    .main-card img {
+        width: 80px;
+    }
+    .main-card h2 {
+        font-size: 1rem;
+    }
+    .sub-card h3{
+        font-size: 0.8rem;
+        color: black;
+        margin-bottom: 3px;
+    }
+    .sub-card p {
+        font-size: 0.6rem;
+    }
+    /* tac */
+    .tac_text h4 {
+        font-size: 1rem;
+        color: black;
+        margin-top: 70px;
+    }
+    .tac_text p {
+        font-size: .6rem;
+    }
+    .tac_slider-container {
+        margin-top: 1.5rem;
+        padding: 0 2rem;
+    }
+    .tac_slider {
+        display: flex;
+        flex-direction: column;
+    }
+    .tac_slider-card {
+        padding: 0.8rem;
+    }
+    .tac_slider-card h1 {
+        font-size: .8rem;
+        margin-bottom: 3px;
+    }
+    .tac_slider-card p {
+        font-size: 0.6rem;
+    }
+    /* about */
+    .about-section {
+        scroll-margin-top: 3rem;
+        margin-top: 3rem;
+    }
+    .aboutus_text {
+        width: 90%;
+        padding: 1.5rem;
+        border-radius: 25px;
+    }
+    .aboutus_text h1 {
+        font-size: 1.5rem;
+    }
+    .aboutus_text p {
+        font-size: 0.6rem;
+        width: 90%;
+    }
+    .aboutus_container {
+        margin-top: 1.5rem;
+        flex-direction: column;
+        padding: 0 2rem;
+    }
+    .aboutus_card {
+        width: 100%;
+    }
+    .aboutus_card img {
+        width: 80px;
+    }
+    .aboutus_card h2 {
+        font-size: 0.8rem;
+        margin-bottom: 3px;
+    }
+    .aboutus_card p {
+        font-size: 0.6rem;
+    }
+    /* founder */
+    .ourteam_text {
+        margin-top: 3rem;
+    }
+    .ourteam_text h1 {
+        font-size: 1.5rem;
+    }
+    .ourteam_text p {
+        font-size: .6rem;
+        width: 80%;
+    }
+    .founder-card {
+        padding: .6rem;
+    }
+    .founder-card img{
+        width: 180px;
+        height: auto;
+        margin-right: 0; /* Add some space between image and text */
+    }
+    .founder-info h1 {
+        font-size: 1rem;
+    }
+    .founder-info h3 {
+        font-size: 0.8rem;
+    }
+    .founder-info p {
+        font-size: 0.6rem;
+    }
+    .team-container {
+        display: grid;
+        grid-template-columns: 150px 150px;
+        gap: 1rem; /* Space between the cards */
+    }
+    .team-card {
+        width: 150px; /* Fixed width for each card */
+        padding: 0.5rem;
+    }
+    .team-card img {
+        width: 100px; /* Adjust the width of the image */
+        height: 100px;
+    }
+    .team-card h4 {
+        margin-top: 3px;
+        font-size: 0.8rem;
+        color: #004AAD;
+    }
+    .team-card h5 {
+        margin-top: 3px;
+        font-size: 0.6rem;
+        color: black;
+    }
+    /* contact */
+    .contact-section {
+        scroll-margin-top: 3rem;
+        margin-top: 3rem;
+    }
+    .contact-content {
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    .contact-details {
+        padding: 0 2rem;
+        width: 100%;
+    }
+    .contact-details h4 {
+        font-size: 1rem;
+    }
+    .contact-details p {
+        font-size: 0.6rem;
+        margin-bottom: 15px;
+    }
+    .contact-details h1 {
+        font-weight: 800;
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+    .contact-details-group {
+        margin-top: 7px;
+    }
+    .contact-details-group img {
+        width: 30px;
+        height: 30px;
+    }
+    .contact-form {
+        width: 95%;
+        padding: 1.5rem;
+        margin: 1rem auto;
+    }
+    .contact-form-group label { 
+        font-size: .8rem;
+    }
+    .contact-form-group input, textarea {
+        font-size: .8rem;
+    }
+    .contact-form button {
+        font-size: .6rem;
+    }
+    /* location */
+    .location-section {
+        margin-top: 3rem;
+    }
+    .location-details {
+        margin-left: 1rem;
+        gap: 0rem;
+    }
+    .location-details img {
+        width: 40px;
+        height: 40px;
+    }
+    .location-details .desc {
+        h1 {
+            font-size: 1.5rem;
+            margin-top: 0;
+            line-height: 30px;
+        }
+        span {
+            color: #004AAD;
+        }
+        p {
+            font: 0.5rem;
+        }
+    }
+    /* faqs */
+    .faqs_title {
+        font-size: 1.5rem;
+    }
+    .faqs_text {
+        font-size: 1rem;
+    }
+    .faqs_description {
+        font-size: 0.6rem;
+    }    
+    .question h3
+    {
+        font-size: 0.8rem;
+    }
+    .answer p
+    {
+        font-size: 0.6rem;
+        text-align: justify;
+    }
+    /* footer */
+    footer {
+        display: none;
+    }
+    .footer-mini {
+        display: block;
+        padding: 0.8rem;
+    }
+    .footer-mini p {
+        font-size: 0.6rem;
+    }
+    /* rent form */
+    .rent-form {
+        max-width: 95%;
+        overflow: auto;
+        padding: 1.5rem;
+    }
+    form {
+        gap: 0.8rem;
+    }
+    .modal-title {
+        text-align: center;
+        font-size: 1.25rem; /* Adjust the font size as needed */
+    }
+    select, input {
+        width: 100%;
+        border-radius: 10px; /* Adjust the border radius as needed */
+        padding: 0.5rem 10px; /* Increase padding for larger input boxes */
+        margin-bottom: 0.5rem;
+        border: 1px solid #c3c3c3; /* Optional: add a default border */
+        font-size: 0.8rem; /* Increase font size if desired */
+    }   
+    .form-button {
+        padding: 10px 20px;
+        font-size: .6rem;
+    }
+    /* ty -pop up */
+    .contact-ty-popup {
+        width: 80%;
+    }
+    .contact-ty-popup img {
+        width: 100px;
+    }
+    .contact-ty-popup h1 {
+        font-size: 1.5em;
+    }
+    .contact-ty-popup p {
+        font-size: 0.6em;
+    }
+    .contact-ty-popup button {
+        font-size: .6em;
+    }
+}
